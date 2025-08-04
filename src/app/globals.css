@@ -1,26 +1,78 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Theme configuration */
+@theme {
+  /* Fonts */
+  --font-fatfrank: fatfrank, sans-serif;
+  --font-futura: futura-pt, sans-serif;
+
+  /* Colours */
+  --color-bg: #ffffff;
+  --color-fg: #171717;
+  --color-funnel: #f1dbd8;
+  --color-primary: #ff8083;
+  --color-secondary: #f95900;
+  --color-brand-yellow: #ffd22f;
+  --color-accent: #4bd282;
+  --color-muted: #929292;
+  --color-border: #eaeaea;
+
+  /* Breakpoints */
+  --breakpoint-3xl: 1920px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Fonts */
+@font-face {
+  font-family: "SagaYOFF-Regular";
+  src:
+    url("/Content/fonts/font.woff2") format("woff2"),
+    url("/Content/fonts/font.woff") format("woff");
+  font-display: swap;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Base HTML styles */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply font-futura antialiased leading-relaxed;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-fatfrank;
+}
+
+p {
+  @apply font-futura text-lg;
+}
+
+/* Buttons */
+
+button:disabled {
+  @apply cursor-not-allowed;
+}
+
+/* Forms */
+input,
+select,
+textarea {
+  @apply w-full px-4 py-2 border border-border rounded-md bg-white font-futura;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  @apply outline-none ring-2 ring-primary;
+}
+
+/* Utility overrides */
+::selection {
+  background: var(--color-primary);
+  color: white;
+}
+
+img {
+  @apply max-w-full h-auto;
 }

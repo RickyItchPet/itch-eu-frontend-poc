@@ -1,0 +1,30 @@
+{
+  "meta": {
+  "title": "Trattamento antipulci per cani e gatti | Itch",
+  "description": "Proteggi i tuoi animali domestici con trattamenti antipulci e vermifughi di alta qualità, sviluppati con veterinari e consegnati gratuitamente ogni mese. Prova gratuita di un mese."
+}
+,
+  "hero": {
+    "title": "Trattamento mensile contro le pulci per gatti e cani, consegnato a domicilio",
+    "description": "Dì addio a pulci, zecche e vermi per sempre, a partire da soli £2.99! Un trattamento su misura, quando ti serve, così non dimentichi mai."
+  },
+
+  "cta": {
+    "start": "Inizia ora"
+  },
+  
+  "plans": {
+    "cat": "Gatto",
+    "smallDog": "Cane piccolo",
+    "mediumDog": "Cane medio"
+  },
+
+  "navbar": {
+    "plans": "Piani",
+    "products": "Prodotti",
+    "help": "Aiuto",
+    "blog": "Blog",
+    "about": "Chi siamo",
+    "account": "Account"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "title": "Flea Treatment for Cats & Dogs | Itch",
+    "description": "Protect your pets with high quality flea and worming treatments - developed with vets & delivered to your door for free every month. One month free trial."
+  },
+  "hero": {
+    "title": "Monthly flea treatment for cats & dogs, delivered to your door",
+    "description": "Stay flea, tick and worm free forever, from just £2.99! A tailored treatment, when you need it, so you never forget."
+  },
+
+  "cta": {
+    "start": "Get Started"
+  },
+
+  "plans": {
+    "cat": "Cat",
+    "smallDog": "Small Dog",
+    "mediumDog": "Medium Dog"
+  },
+    "navbar": {
+    "plans": "Plans",
+    "products": "Products",
+    "help": "Help",
+    "blog": "Blog",
+    "about": "About Us",
+    "account": "Account"
+  }
+}
