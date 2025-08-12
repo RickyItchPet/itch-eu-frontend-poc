@@ -29,13 +29,11 @@ export default async function LocaleLayout({ children, params }: Props) {
       <head>
         <link rel="stylesheet" href="https://use.typekit.net/pxx0axi.css" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <link rel="icon" href="/favicon-32x32.png" sizes="32x32" />
-        <link rel="icon" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       </head>
       <body>
         <main>
-          <NextIntlClientProvider locale={params.locale} messages={messages}>
+          <NextIntlClientProvider locale={locale} messages={messages}>
             <Navbar />
             <LocaleToggle />
             {children}

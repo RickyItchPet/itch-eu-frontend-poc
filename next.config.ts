@@ -1,9 +1,17 @@
-import {NextConfig} from "next";
+import { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
- 
+
 const nextConfig: NextConfig = {
-    devIndicators: false
+  devIndicators: false,
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.ctfassets.net",
+      },
+    ],
+  },
 };
- 
+
 const withNextIntl = createNextIntlPlugin();
 export default withNextIntl(nextConfig);

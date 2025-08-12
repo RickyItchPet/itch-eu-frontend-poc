@@ -20,12 +20,38 @@ const Home = async ({ params }: { params: { locale: string } }) => {
   const { locale } = await params;
   const data = await getPageData(locale, "/");
 
-  const sections = data?.sections as Array<HeroSectionEntry>;
+  const sections = data?.sections as unknown as Array<HeroSectionEntry>;
   const hero = sections.find((s) => s.sys?.contentType?.sys?.id === "heroSection");
 
-  const { title, description, ctaText } = hero?.fields as HeroFields;
+  const {
+    title,
+    description,
+    ctaText,
+    ctaHref,
+    imageDesktopLeft,
+    imageDesktopRight,
+    imageMobileBottom,
+    trustPilotText,
+    trustPilotLogo,
+    trustPilotStars,
+  } = hero?.fields as HeroFields;
 
-  return <HeroSection title={title} description={description} ctaText={ctaText} />;
+  type CFAsset = { fields?: { file?: { url?: string }; title?: string } };
+
+  return (
+    <HeroSection
+      title={title}
+      description={description}
+      ctaText={ctaText}
+      ctaHref={ctaHref}
+      imageDesktopLeft={imageDesktopLeft as CFAsset}
+      imageDesktopRight={imageDesktopRight as CFAsset}
+      imageMobileBottom={imageMobileBottom as CFAsset}
+      trustPilotText={trustPilotText as string}
+      trustPilotLogo={trustPilotLogo as CFAsset}
+      trustPilotStars={trustPilotStars as CFAsset}
+    />
+  );
 };
 
 export default Home;
