@@ -26,5 +26,14 @@
     "blog": "Blog",
     "about": "Chi siamo",
     "account": "Account"
+  },
+    "signin": {
+    "title": "Bentornato su Itch",
+    "subtitle": "Accedi al tuo account",
+    "email": "Indirizzo email",
+    "password": "Password",
+    "submit": "Accedi",
+    "forgotPassword": "Password dimenticata?",
+    "error": "Per favore compila entrambi i campi"
   }
 }

@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Itch EU/ITA Frontend
 
-## Getting Started
+This is a prototype frontend for Itch Pet's EU and Italian markets using Next.js 15, Tailwind CSS, next-intl for localization, and Contentful for CMS content (optional at this stage).
 
-First, run the development server:
+## Installation
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. Clone the repository.
+2. Run `npm install` to install the project dependencies.
+3. Create a `.env.local` file based on `.env.example` and fill in any required values such as Contentful credentials.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Usage
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To start the development server, run `npm run dev`. The app will be available at `http://localhost:3000`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Localization
 
-## Learn More
+Localized UI text is stored in `/messages/en.json` and `/messages/it.json` and loaded using `next-intl`. To use the localization, import `useTranslations` from `next-intl` and call it with the appropriate translation key.
 
-To learn more about Next.js, take a look at the following resources:
+Contentful locales are handled via the cms fields.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Styling
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Tailwind CSS v4 is configured in styles/globals.css using the new @theme API. No separate tailwind.config.js is required.
 
-## Deploy on Vercel
+## Commands
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Development: npm run dev
+Build: npm run build
+Production Start: npm run start

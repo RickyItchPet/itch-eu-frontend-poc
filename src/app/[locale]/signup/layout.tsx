@@ -8,7 +8,7 @@ export default function SignupLayout({ children }: { children: React.ReactNode }
   const currentIndex = steps.findIndex((step) => pathname.includes(step));
 
   return (
-    <div className="min-h-screen bg-funnel flex flex-col items-center">
+    <div className="min-h-screen bg-funnel flex flex-col items-center px-6 py-12">
       <div className="flex gap-4 my-8">
         {steps.map((step, index) => {
           const isCompletedOrCurrent = index <= currentIndex;

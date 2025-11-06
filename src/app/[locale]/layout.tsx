@@ -3,20 +3,10 @@ import "../globals.css";
 import LocaleToggle from "@/components/ui/LocaleToggle";
 import { NextIntlClientProvider } from "next-intl";
 
-// ------- Equivalent to the LayoutModel in C# -------
-
 type Props = {
-  children: React.ReactNode; // The rendered HTML of nested pages (like @RenderBody())
-  params: { locale: string }; // Route param captured by the [locale] folder
+  children: React.ReactNode;
+  params: { locale: string };
 };
-
-// public class LayoutModel
-// {
-//     public IHtmlContent Body { get; set; }
-//     public string Locale { get; set; }
-// }
-
-// ------- Eend of equivalent to the LayoutModel in C# -------
 
 export default async function LocaleLayout({ children, params }: Props) {
   // Required await due to Next.js 15 async params

@@ -24,5 +24,14 @@
     "blog": "Blog",
     "about": "About Us",
     "account": "Account"
+  },
+   "signin": {
+    "title": "Welcome back to Itch",
+    "subtitle": "Please sign in to your account",
+    "email": "Email address",
+    "password": "Password",
+    "submit": "Sign in",
+    "forgotPassword": "Forgot password?",
+    "error": "Please fill out both fields"
   }
 }
